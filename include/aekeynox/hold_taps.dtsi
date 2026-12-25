@@ -148,8 +148,8 @@
 //  #define LTHUMB_REACH  &none
 //  #define RTHUMB_REACH  &none
 //  #define RTHUMB_HOME   &MHLT NAV_LAYER SPACE
-  #define RTHUMB_TUCK   &sc SYMBOLS_LAYER ENTER
-#endif
+//  #define RTHUMB_TUCK   &sc SYMBOLS_LAYER ENTER
+//#endif
 
 // nav layers' thumb keys
 #ifdef HT_ARSENIK
