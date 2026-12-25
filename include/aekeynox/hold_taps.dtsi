@@ -107,12 +107,14 @@
   #define SYM_NUM_LAYER &EZ_SL(NUM_LAYER)
 #endif
 
-#define LTHUMB_TT  &hrm CTL_CMD SPACE
-#define RTHUMB_TT  &magic_backspace
-#define LTHUMB_HRM &MHLT NAV_LAYER SPACE
-#define RTHUMB_HRM &magic_backspace
-#define LTHUMB_S34 &MHLT NAV_LAYER SPACE
-#define RTHUMB_S34 &magic_backspace_34_keys
+#ifdef LHAND_SPACE
+  #define LTHUMB_TT  &hrm CTL_CMD SPACE
+  #define RTHUMB_TT  &magic_backspace
+  #define LTHUMB_HRM &MHLT NAV_LAYER SPACE
+  #define RTHUMB_HRM &magic_backspace
+  #define LTHUMB_S34 &MHLT NAV_LAYER SPACE
+  #define RTHUMB_S34 &magic_backspace_34_keys
+#endif
 
 //#ifdef HT_NONE
 //  #define LTHUMB_TUCK   &kp ALT_CTL
