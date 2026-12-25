@@ -12,4 +12,7 @@ LT1 LT2 LT3   RT3 RT2 RT1
 // This keyboard has only two keys per thumb.
 // Ensure the 2TK flavor is selected.
 
+// Klor-specific base-layer thumb assignments.
+#define KLOR_CUSTOM_THUMBS
+
 #include <aekeynox/selenium.keymap>
