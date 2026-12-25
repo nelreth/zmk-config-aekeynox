@@ -153,12 +153,12 @@
 //  #define RTHUMB_TUCK   &sc SYMBOLS_LAYER ENTER
 //#endif
 
-#ifdef KLOR_CUSTOM_THUMBS
-  #undef LTHUMB_REACH
-  #undef RTHUMB_HOME
-  #define LTHUMB_REACH  &kp SPACE
-  #define RTHUMB_HOME   &kp BACKSPACE
-#endif
+//#ifdef KLOR_CUSTOM_THUMBS
+//  #undef LTHUMB_REACH
+//  #undef RTHUMB_HOME
+//  #define LTHUMB_REACH  &kp SPACE
+//  #define RTHUMB_HOME   &kp BACKSPACE
+//#endif
 
 // nav layers' thumb keys
 #ifdef HT_ARSENIK
