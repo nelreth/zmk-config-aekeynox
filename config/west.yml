@@ -20,6 +20,9 @@ manifest:
       url-base: https://github.com/rloutier
     - name: rschenk
       url-base: https://github.com/rschenk
+    - name: nelreth
+      url-base: https://github.com/nelreth
+
 
   projects:
       # We rely on a fork of ZMK for a couple of reasons:
@@ -80,6 +83,10 @@ manifest:
     - name: zmk-keyboard-re-gret
       remote: rschenk
       revision: 34ca1fc7dc6991475b0c20f2c8361598e7aaeaca
+
+    - name: zmk-config-klor
+      remote: nelreth
+      revision: main
 
   self:
     path: config
