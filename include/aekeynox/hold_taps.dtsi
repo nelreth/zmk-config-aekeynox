@@ -131,9 +131,9 @@
 //#elif defined HT_HOME_ROW_MODS || defined HT_CALLUM_MODS
   #define LTHUMB_TUCK   &shift_caps
   #define LTHUMB_HOME   LTHUMB_HRM
-  #define LTHUMB_REACH  &MHSC FN_MEDIA_LAYER REACH_TAP
+  #define LTHUMB_REACH  &MHSC FN_MEDIA_LAYER SPACE
   #define RTHUMB_REACH  &MHSC HRM_LAYER ENTER
-  #define RTHUMB_HOME   RTHUMB_HRM
+  #define RTHUMB_HOME   &MHLT NAV_LAYER BACKSPACE
   #define RTHUMB_TUCK   &sym_shift_altgr
 //#elif defined HT_TWO_THUMB_KEYS || defined HT_CALLUM_MODS_2TK
 //  #define LTHUMB_TUCK   &mt LSHIFT REACH_TAP
