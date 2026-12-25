@@ -114,40 +114,40 @@
 #define LTHUMB_S34 &MHLT NAV_LAYER SPACE
 #define RTHUMB_S34 &magic_backspace_34_keys
 
-#ifdef HT_NONE
-  #define LTHUMB_TUCK   &kp ALT_CTL
-  #define LTHUMB_HOME   &kp CTL_CMD
-  #define LTHUMB_REACH  &kp GUI_OPT
-  #define RTHUMB_REACH  &MHMO NAV_LAYER
-  #define RTHUMB_HOME   &kp SPACE
-  #define RTHUMB_TUCK   &mo SYMBOLS_LAYER
-#elifdef HT_THUMB_TAPS
-  #define LTHUMB_TUCK   &shift_caps
-  #define LTHUMB_HOME   LTHUMB_TT
-  #define LTHUMB_REACH  &mt GUI_OPT REACH_TAP
-  #define RTHUMB_REACH  &mt ALT_CTL ENTER
-  #define RTHUMB_HOME   RTHUMB_TT
-  #define RTHUMB_TUCK   &sym_shift_altgr
-#elif defined HT_HOME_ROW_MODS || defined HT_CALLUM_MODS
+//#ifdef HT_NONE
+//  #define LTHUMB_TUCK   &kp ALT_CTL
+//  #define LTHUMB_HOME   &kp CTL_CMD
+//  #define LTHUMB_REACH  &kp GUI_OPT
+//  #define RTHUMB_REACH  &MHMO NAV_LAYER
+//  #define RTHUMB_HOME   &kp SPACE
+//  #define RTHUMB_TUCK   &mo SYMBOLS_LAYER
+//#elifdef HT_THUMB_TAPS
+//  #define LTHUMB_TUCK   &shift_caps
+//  #define LTHUMB_HOME   LTHUMB_TT
+//  #define LTHUMB_REACH  &mt GUI_OPT REACH_TAP
+//  #define RTHUMB_REACH  &mt ALT_CTL ENTER
+//  #define RTHUMB_HOME   RTHUMB_TT
+//  #define RTHUMB_TUCK   &sym_shift_altgr
+//#elif defined HT_HOME_ROW_MODS || defined HT_CALLUM_MODS
   #define LTHUMB_TUCK   &shift_caps
   #define LTHUMB_HOME   LTHUMB_HRM
   #define LTHUMB_REACH  &MHSC FN_MEDIA_LAYER REACH_TAP
   #define RTHUMB_REACH  &MHSC HRM_LAYER ENTER
   #define RTHUMB_HOME   RTHUMB_HRM
   #define RTHUMB_TUCK   &sym_shift_altgr
-#elif defined HT_TWO_THUMB_KEYS || defined HT_CALLUM_MODS_2TK
-  #define LTHUMB_TUCK   &mt LSHIFT REACH_TAP
-  #define LTHUMB_HOME   LTHUMB_S34
-  #define LTHUMB_REACH  LTHUMB_TUCK
-  #define RTHUMB_REACH  &MHSC SYMBOLS_LAYER ENTER
-  #define RTHUMB_HOME   RTHUMB_S34
-  #define RTHUMB_TUCK   RTHUMB_REACH
-#elifdef HT_ARSENIK
-  #define LTHUMB_TUCK   &mt LSHIFT BACKSPACE
-  #define LTHUMB_HOME   &none
-  #define LTHUMB_REACH  &none
-  #define RTHUMB_REACH  &none
-  #define RTHUMB_HOME   &MHLT NAV_LAYER SPACE
+//#elif defined HT_TWO_THUMB_KEYS || defined HT_CALLUM_MODS_2TK
+//  #define LTHUMB_TUCK   &mt LSHIFT REACH_TAP
+//  #define LTHUMB_HOME   LTHUMB_S34
+//  #define LTHUMB_REACH  LTHUMB_TUCK
+//  #define RTHUMB_REACH  &MHSC SYMBOLS_LAYER ENTER
+//  #define RTHUMB_HOME   RTHUMB_S34
+//  #define RTHUMB_TUCK   RTHUMB_REACH
+//#elifdef HT_ARSENIK
+//  #define LTHUMB_TUCK   &mt LSHIFT BACKSPACE
+//  #define LTHUMB_HOME   &none
+//  #define LTHUMB_REACH  &none
+//  #define RTHUMB_REACH  &none
+//  #define RTHUMB_HOME   &MHLT NAV_LAYER SPACE
   #define RTHUMB_TUCK   &sc SYMBOLS_LAYER ENTER
 #endif
 
